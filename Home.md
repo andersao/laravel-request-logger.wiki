@@ -1,2 +1,2 @@
-Welcome to the laravel-request-logger wiki for laravel 500!
+Welcome to the laravel-request-logger wiki for laravel 5!
 
